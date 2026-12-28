@@ -1,25 +1,18 @@
 # André Caire
 
-**Physicist | M.Sc. candidate in Asymptotically Safe Quantum Gravity | Scientific computing and data analysis**
+**Physicist working on gravitational-wave backgrounds and black-hole populations**
 
-I am a physicist and M.Sc. candidate at São Paulo State University (UNESP), where I research asymptotically safe quantum gravity. My background includes gravitational-wave astrophysics, numerical modelling, Bayesian inference, and scientific data analysis.
+I am a physicist from São Paulo State University (UNESP), Brazil. I am interested in how populations of black-hole binaries build up the gravitational-wave background, and in what pulsar timing arrays can tell us about them.
 
-I have also conducted research at the University of Birmingham involving pulsar timing arrays, stochastic gravitational-wave backgrounds, and supermassive black hole population models.
+## Research
 
-My work focuses on using Python to translate mathematical and physical problems into computational models and reproducible analyses.
+- **Supermassive black-hole binaries and pulsar timing arrays**, with Riccardo Sturani (IFT-UNESP). We study how a finite observing time affects the signal of slowly evolving binaries.
+- **Population III toy model**, during a research visit to the University of Birmingham (January to March 2026), supervised by Patricia Schmidt. An exploratory Bayesian analysis with NANOGrav 15-year data: [popiii-nanograv-bayesian-analysis](https://github.com/AndreCaire/popiii-nanograv-bayesian-analysis).
+- **Asymptotically safe quantum gravity**, M.Sc. in progress at UNESP.
 
-## Research and technical interests
+## Tools
 
-- Quantum gravity and asymptotic safety
-- Scientific computing and numerical methods
-- Bayesian inference and statistical modelling
-- Gravitational-wave astrophysics
-- Data science and machine learning
-- Quantitative research
-
-## Technologies
-
-`Python` · `NumPy` · `SciPy` · `Matplotlib` · `Jupyter` · `Linux` · `Git`
+`Python` · `NumPy` · `SciPy` · `Matplotlib` · `Jupyter` · `ceffyl` · `PTMCMCSampler` · `Git` · `Linux`
 
 ## Contact
 
